@@ -8,3 +8,6 @@ matplotlib
 seaborn
 tqdm
 kaggle
+kagglehub
+joblib
+gradio
